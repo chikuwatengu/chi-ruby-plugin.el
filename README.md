@@ -1,5 +1,5 @@
 
-# 🍡 chi-ruby-plugin.el
+# 🍡 ちいこまルビイプラグイン 〜chi-ruby-plugin.el〜
 
 
 Tiny yet powerful ruby macro plugin for Emacs Org-mode ✨
