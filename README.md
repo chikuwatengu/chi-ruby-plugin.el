@@ -1,11 +1,11 @@
 
-🍡 chi-ruby-plugin.el
+# 🍡 chi-ruby-plugin.el
 
 
 Tiny yet powerful ruby macro plugin for Emacs Org-mode ✨
 
 
-📖 概要 / Overview
+# 📖 概要 / Overview
 
 「ちょっとした単発のブログ記事やメモに、わざわざルビ辞書ファイルを用意せずにサクッとルビを振りたい……！✍️」
 「ちくわ天狗印のmy-ebook.elやmasaistudio-site-generatorなどの素敵なOrg-mode 用ツールを使用して小説や記事を書いているとき、うっかり #+SETUPFILE: を書き忘れてエクスポートしたら Undefined Org macro: r; aborting と怒られてビルドが止まった……！😭」
@@ -13,7 +13,7 @@ chi-ruby-plugin.el は、ちいさくてかわいい Emacs 拡張コレクショ
 電子書籍ビルダー my-ebook.el と、静的サイトビルダー masaistudio-site-generator.el の双方に「共通プラグイン」として挿すことで、どの Org ファイルからでも {{{r(親文字_よみ)}}} マクロを安全に展開できるようにします。
 さらに本プラグインは、連携パッケージの補助パーツにとどまらず、単体で導入してもあらゆる Org-mode 環境で快適にルビ振りが完結する「スタンドアローンな汎用ルビプラグイン」 を目指して開発を進めています 🚀🌟
 
-🛡️ なぜこのプラグインが必要なのか？（親切設計とフォールバックの仕組み）
+# 🛡️ なぜこのプラグインが必要なのか？（親切設計とフォールバックの仕組み）
 
 Org-mode でルビマクロ {{{r(...)}}} を使う際、通常の運用では「ルビ辞書ファイル」や「組版・出力設定ファイル（#+SETUPFILE:）」を原稿ごとにリンクする必要があります。
 しかし、執筆の現場では次のような「うっかり」や「手軽さ重視」の場面が必ずやってきます：
@@ -40,7 +40,7 @@ my-ebook.el と連携しており、原稿にルビ辞書ファイルがリン�
 💡 ワンポイント・ヒント（解説記事で記法そのものを見せたいとき）
 ドキュメント内で {{{r(...)}}} を展開させずコード文字のまま表示したい場合は、Org-mode 標準のインラインコード記法（イコール =）で囲んで ={{{r(竈_かまど)}}}= のように記述してください（Zola 等の Markdown 環境ではチルダ ~ だと打ち消し線になることがあるため、イコール = がおすすめです！）。
 
-🔌 他のルビ記法との違い（参考：my-ebook.el 連携時）
+# 🔌 他のルビ記法との違い（参考：my-ebook.el 連携時）
 
 my-ebook.el 側の実験的ルビ機能（my-ebook/enable-experimental-ruby-syntax）を有効にしている場合、以下の記法も併用できます。
 
@@ -50,12 +50,12 @@ my-ebook.el 側の実験的ルビ機能（my-ebook/enable-experimental-ruby-synt
 青空文庫形式	｜空条承太郎《くうじょうじょうたろう》	辞書を一切参照せず、その場の親文字とルビから直接 <ruby> / \ltjruby を生成します。
 
 
-📦 依存関係 / Dependencies
+# 📦 依存関係 / Dependencies
 
 • Emacs Lisp パッケージ: 外部の 3rd パーティー製パッケージへの依存は一切ありません（Emacs 28.1 以降に標準付属の ox のみで動作します）🪶
 • 任意連携パッケージ: my-ebook.el、masaistudio-site-generator.el（単体でも動作します）。
 
-⚙️ インストールと設定 / Installation
+# ⚙️ インストールと設定 / Installation
 
 1. chi-ruby-plugin.el をロードパスの通ったディレクトリ（例: ~/.emacs.d/user-lisp/）に配置します。
 2. init.el（または init.org）に以下を追記します。
@@ -67,12 +67,13 @@ emacs-lisp
 (require 'masaistudio-site-generator)
 コードは注意してご使用ください。
 
-🗺️ ロードマップ / Roadmap
+# 🗺️ ロードマップ / Roadmap
 
 • v0.1.0-alpha: グローバル {{{r(...)}}} マクロディスパッチャと 親文字(よみ) 安全フォールバック機構の実装。
 • ルビ辞書検索エンジンのプラグイン統合: 現在 my-ebook.el に内蔵されているルビ辞書パーサー（= キー :: / - キー ::）を本プラグインへ集約し、完全スタンドアローンでも辞書検索が完結するように拡張。
 • 実験的ルビ記法（{r(キー)}・青空文庫形式 ｜親文字《ルビ》）の統合: どのバックエンドでも共通して使えるプラグイン標準機能として統合。
 
-📄 ライセンス / License
+# 📄 ライセンス / License
 
 GNU General Public License v3.0 (GPL-3.0)
+# 
